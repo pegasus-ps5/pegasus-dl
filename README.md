@@ -5,12 +5,12 @@
 Browse catalogs, download files and install compatible packages directly on
 your PS5, using your controller.
 
-**[Download Pegasus DL+ 2.0.7](https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.7/PPSA99998.ffpfsc)**
+**[Download Pegasus DL+ 2.0.8](https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.8/PPSA99998.ffpfsc)**
 
-## Upgrading from 2.0.5 or earlier
+## Upgrading from 2.0.7 or earlier
 
 With Pegasus DL+ closed, replace your existing `PPSA99998.ffpfsc` with the
-2.0.7 file. Automatic updates resume after this one-time upgrade.
+2.0.8 file.
 
 ## Features
 
