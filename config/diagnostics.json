@@ -1,9 +1,9 @@
 {
   "type": "pegasus-diagnostics-policy",
   "version": 1,
-  "revision": 3,
-  "issued_at": 1792892780,
-  "expires_at": 1795484780,
+  "revision": 4,
+  "issued_at": 1798127960,
+  "expires_at": 1800719960,
   "enabled": true,
   "error_codes": [
     "browser.runtime.failed",
