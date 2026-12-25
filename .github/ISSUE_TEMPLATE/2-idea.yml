@@ -1,0 +1,15 @@
+name: Suggest an idea
+description: Ask for a new feature or an improvement.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please [search the existing ideas](https://github.com/pegasus-ps5/pegasus-dl/issues?q=is%3Aissue+label%3Aenhancement) first. If yours is already there, add a 👍 to it.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and how would it help?
+      description: One idea per issue, please. This page is public, so leave out personal details.
+    validations:
+      required: true

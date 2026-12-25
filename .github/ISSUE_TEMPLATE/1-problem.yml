@@ -1,0 +1,30 @@
+name: Report a problem
+description: Something in Pegasus DL+ fails, crashes or behaves wrongly.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Don't post account keys, passwords, email addresses or download links, and check your photos for them too.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong?
+      description: Tell us what you did and what happened. Copy the exact error message or add a photo if you can.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Pegasus DL+ version
+      description: Shown at the top of the app.
+      placeholder: "2.0.8"
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: PS5 firmware
+      placeholder: "13.60"
+    validations:
+      required: true
