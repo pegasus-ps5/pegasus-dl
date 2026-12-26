@@ -28,3 +28,10 @@ body:
       placeholder: "13.60"
     validations:
       required: true
+  - type: input
+    id: support_id
+    attributes:
+      label: Support ID
+      description: Shown in Settings from version 2.0.9. It helps us find your error reports.
+    validations:
+      required: false
