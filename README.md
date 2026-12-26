@@ -5,12 +5,15 @@
 Browse catalogs, download files and install compatible packages directly on
 your PS5, using your controller.
 
-**[Download Pegasus DL+ 2.0.8](https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.8/PPSA99998.ffpfsc)**
+**[Download Pegasus DL+ 2.0.9](https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.9/PPSA99998.ffpfsc)**
 
-## Upgrading from 2.0.7 or earlier
+## Updating to 2.0.9
 
-With Pegasus DL+ closed, replace your existing `PPSA99998.ffpfsc` with the
-2.0.8 file.
+- **From 2.0.6, 2.0.7 or 2.0.8:** Pegasus DL+ offers the update at startup. If it
+  closes, open it again. If it still shows the old version, close it and replace
+  your existing `PPSA99998.ffpfsc` with the 2.0.9 file once.
+- **From 2.0.5 or older:** close Pegasus DL+ and replace your existing
+  `PPSA99998.ffpfsc` with the 2.0.9 file.
 
 ## Features
 
@@ -35,9 +38,11 @@ The runtime includes firmware support through 14.42.
 3. Choose a download folder in Settings, review your catalogs in Sources, and
    start browsing in Store.
 
-The app checks for updates at startup when idle. Automatic replacement requires
-a physical FFPFSC image and ShadowMountPlus API v1. For other setups, close
-the app and replace the image manually. Update preferences are in Settings.
+The app checks for updates at startup and downloads them while you use it. Choose
+**Restart now**, or the update installs after you close the app. Automatic
+replacement requires a physical FFPFSC image and ShadowMountPlus API v1. For
+other setups, close the app and replace the image manually. Update preferences
+are in Settings.
 
 Pegasus DL+ reports app launches and reliability diagnostics to help improve the app.
 Selected failures may automatically attach a redacted diagnostic log, retained
