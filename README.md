@@ -48,7 +48,8 @@ replacement requires a physical FFPFSC image and ShadowMountPlus API v1. For
 other setups, close the app and replace the image manually. Update preferences
 are in Settings.
 
-Pegasus DL+ reports app launches and reliability diagnostics to help improve the app.
+Pegasus DL+ reports app launches, problems, basic usage totals and which known download
+sites work, to help improve the app. It never sends links or game names.
 Selected failures may automatically attach a redacted diagnostic log, retained
 for seven days.
 
