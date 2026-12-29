@@ -1,0 +1,13 @@
+{
+  "build_id": "ps5-v2.0.12-beta1_872d49720bf8-939ae26bb4f8-fdf06729",
+  "channel": "beta",
+  "format": "ffpfsc",
+  "product": "pegasus-dl-native",
+  "release_url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/native-v2.0.12-beta1",
+  "schema": 1,
+  "sha256": "c59ad8ebfc5bbae2cbfbbd705358e66af93581ef1d17d8ea578d3b07255aade9",
+  "size": 47382528,
+  "title_id": "PPSA99998",
+  "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.12-beta1/PPSA99998.ffpfsc",
+  "version": "2.0.12-beta1"
+}
