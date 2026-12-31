@@ -5,11 +5,11 @@
 Browse catalogs, download files and install compatible packages directly on
 your PS5, using your controller.
 
-**[Download Pegasus DL+ 2.0.11](https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.11/PPSA99998.ffpfsc)**
+**[Download Pegasus DL+ 2.0.12](https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.12/PPSA99998.ffpfsc)**
 
 ## Updating from an older version
 
-- **From 2.0.9 or 2.0.10:** Pegasus DL+ downloads the update by itself. Choose
+- **From 2.0.9 or later:** Pegasus DL+ downloads the update by itself. Choose
   **Restart now** and let it reopen by itself. Opening it yourself in the meantime
   can stop the update from installing. If that happens, restart your PS5.
 - **From 2.0.6, 2.0.7 or 2.0.8:** Pegasus DL+ offers the update at startup. If it
@@ -20,13 +20,17 @@ your PS5, using your controller.
 
 ## Features
 
-- Browse and search catalogs with banners, screenshots and descriptions, compare
-  available versions and choose a download link.
+- Browse a Home page with new releases, top rated games and genres, or search and
+  sort the full list.
+- See banners, screenshots, descriptions and ratings, compare available versions and
+  choose a download link.
 - Open provider pages in the built-in browser and capture downloads.
 - Manage the download queue, choose destinations, and extract supported archives.
+- Install PKGs from a link, a drive or inside a 7z archive.
 - Continue downloads and extraction in the background after closing the app.
 - Extract folder games for ShadowMount while preserving backport folders and hiding unfinished extractions.
-- Connect Real-Debrid or TorBox, including account linking from your phone.
+- Connect Real-Debrid or TorBox, including account linking from your phone, and use
+  your cloud files like a drive.
 - Browse installed titles and manage files across mounted storage.
 - Choose from eleven languages, with localized keyboards and Arabic RTL support.
 
