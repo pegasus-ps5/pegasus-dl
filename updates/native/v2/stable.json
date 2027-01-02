@@ -1,13 +1,13 @@
 {
-  "build_id": "ps5-v2.0.12_291e92874bb5-5e76ee2c5497-6e5f1bf1",
+  "build_id": "ps5-v2.0.13_2498586d06cc-7a7ff134b9e9-2e20da89",
   "channel": "stable",
   "format": "ffpfsc",
   "product": "pegasus-dl-native",
-  "release_url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/native-v2.0.12",
+  "release_url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/native-v2.0.13",
   "schema": 1,
-  "sha256": "43b5a33425d124d31fcb75c61c071378ecd5291e2ecb9dcd6ddc9402ed309c61",
-  "size": 47710208,
+  "sha256": "10d77e1a7ab460560489d4ff655720d4613ef0d8a56c95aa9275d5910b87367f",
+  "size": 48234496,
   "title_id": "PPSA99998",
-  "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.12/PPSA99998.ffpfsc",
-  "version": "2.0.12"
+  "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.13/PPSA99998.ffpfsc",
+  "version": "2.0.13"
 }
