@@ -5,7 +5,7 @@
 Browse catalogs, download files and install compatible packages directly on
 your PS5, using your controller.
 
-**[Download Pegasus DL+ 2.0.12](https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.12/PPSA99998.ffpfsc)**
+**[Download Pegasus DL+ 2.0.13](https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.13/PPSA99998.ffpfsc)**
 
 ## Updating from an older version
 
@@ -28,6 +28,7 @@ your PS5, using your controller.
 - Manage the download queue, choose destinations, and extract supported archives.
 - Install PKGs from a link, a drive or inside a 7z archive.
 - Continue downloads and extraction in the background after closing the app.
+- Control Pegasus from the browser on your phone or computer: downloads, files and settings. Turn it on in Settings, Phone & PC.
 - Extract folder games for ShadowMount while preserving backport folders and hiding unfinished extractions.
 - Connect Real-Debrid or TorBox, including account linking from your phone, and use
   your cloud files like a drive.
